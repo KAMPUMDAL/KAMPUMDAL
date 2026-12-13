@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm KAM
 
-<!--
-**KAMPUMDAL/KAMPUMDAL** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Self-taught Solidity and React developer, building dapps like a hotel booking system.
 
-Here are some ideas to get you started:
+## What I'm working on
+- **HotelBooking:** a hotel booking dapp in Solidity and Foundry, tested and deployed on Sepolia, with a React frontend in progress
+- **Highland-Fund:** a crowdfunding dapp, with the goal of supporting a highland community
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Stack
+Solidity, Foundry, JavaScript, React, ethers.js, Node.js
+
+## Goal
+Junior Solidity or frontend Web3 role.
